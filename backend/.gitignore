@@ -1,0 +1,9 @@
+# node modules
+node_modules
+
+# environment file
+.env
+
+# logs
+npm-debug.log
+yarn-
